@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
+    <book>
+        <id>BK001</id>
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <isbn>978-0-7432-7356-5</isbn>
+        <category>Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK002</id>
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <isbn>978-0-06-112008-4</isbn>
+        <category>Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK003</id>
+        <title>1984</title>
+        <author>George Orwell</author>
+        <isbn>978-0-452-28423-4</isbn>
+        <category>Science Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK004</id>
+        <title>Pride and Prejudice</title>
+        <author>Jane Austen</author>
+        <isbn>978-0-14-143951-8</isbn>
+        <category>Classic Literature</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK005</id>
+        <title>The Catcher in the Rye</title>
+        <author>J.D. Salinger</author>
+        <isbn>978-0-316-76948-0</isbn>
+        <category>Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK006</id>
+        <title>Lord of the Flies</title>
+        <author>William Golding</author>
+        <isbn>978-0-571-05686-5</isbn>
+        <category>Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK007</id>
+        <title>Animal Farm</title>
+        <author>George Orwell</author>
+        <isbn>978-0-452-28424-1</isbn>
+        <category>Fiction</category>
+        <status>Available</status>
+    </book>
+    <book>
+        <id>BK008</id>
+        <title>The Hobbit</title>
+        <author>J.R.R. Tolkien</author>
+        <isbn>978-0-544-33644-0</isbn>
+        <category>Fantasy</category>
+        <status>Available</status>
+    </book>
+</books>
+

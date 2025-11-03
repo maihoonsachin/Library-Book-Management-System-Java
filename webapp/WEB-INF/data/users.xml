@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<users>
+    <user>
+        <userId>LIB001</userId>
+        <username>librarian</username>
+        <password>admin123</password>
+        <role>Librarian</role>
+    </user>
+    <user>
+        <userId>STU001</userId>
+        <username>student1</username>
+        <password>student123</password>
+        <role>Student</role>
+    </user>
+    <user>
+        <userId>STU002</userId>
+        <username>student2</username>
+        <password>student123</password>
+        <role>Student</role>
+    </user>
+</users>
+
